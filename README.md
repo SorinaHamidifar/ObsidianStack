@@ -1,7 +1,7 @@
 # ================================
 # Project: SolidCore Foundation 
 # Description:
-# A rock-solid foundation for scalable and secure pro
+# A rock-solid foundation for scalable and secure project
 # Focused on creating robust, well-structured, and future-proof code.
 # ================================
 
